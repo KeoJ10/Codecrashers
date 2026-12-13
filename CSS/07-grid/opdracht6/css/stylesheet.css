@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+}
+
+body {
+    background-color: rgb(25,25,25);
+    font-size: 16px;
+}
+
+.cell img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    display: block;
+}
+
+#container {
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-rows: 267px 267px;
+    max-height: 534px;
+    background-color: darkviolet;
+}
+
+.banner {
+    display: grid;
+    grid-template-columns:  1fr  minmax(100px, 533px)  1fr;
+    height: 200px;
+    background: rgb(40, 47, 53);
+    align-items: center;
+    justify-items: center;
+}
+
+.content {
+    display: grid;
+    grid-template-columns:  1fr minmax(100px, 533px) 1fr;
+    height: 469px;
+    background-color: white;
+}
+
+.cell:nth-child(1){
+    background-color: black;
+    grid-area: 1 / 1;
+}
+
+.cell:nth-child(2){
+    background-color: goldenrod;
+    grid-area: 1 / 2;
+}
+
+.cell:nth-child(3){
+    background-color: darkslategray;
+    grid-area: 2 / 1 / 2 / 3;
+}
+
+.cell:nth-child(4){
+    background-color: blue;
+    grid-area: 1 / 3 / span 2 / 3;
+}
+
+.cell:nth-child(5){
+    background-color: khaki;
+    grid-area: 1 / 4 / span 2 / 4;
+}
+
+.cell:nth-child(6){
+    background-color: navy;
+    grid-area: 1 / 5 / 1 / span 6;
+}
+
+.cell:nth-child(7){
+    background-color: palevioletred;
+}
+
+.cell:nth-child(8){
+    background-color: fuchsia;
+}
+
+.content-cell:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.banner .banner-cell button {
+    background-color: rgb(40, 47, 53);
+    color: white;
+    height: 51px;
+    width: 315px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.input {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+}
+
+.input input {
+    text-align: center;
+    color: grey;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+.content .content-cell button {
+    background-color: rgb(99, 193, 157);
+    color: white;
+    width: 75px;
+    height: 50px;
+    font-size: 1.3rem;
+    border: none;
+}
