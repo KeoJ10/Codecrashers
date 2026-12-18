@@ -22,7 +22,7 @@ body {
 .tiles {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
-    grid-template-rows: 267px 267px;
+    grid-template-rows: 1fr 1fr;
     max-height: 534px;
     background-color: darkviolet;
 }
