@@ -1,0 +1,28 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.background-gradiant {
+    width: 600px;
+    height: 200px;
+}
+
+.background-gradiant:nth-child(1) {
+    background-image: linear-gradient(90deg, black, violet);
+}
+
+.background-gradiant:nth-child(2) {
+    background-image: linear-gradient(20deg, grey, white, grey);
+}
+
+.background-gradiant:nth-child(3) {
+    background-image: linear-gradient(mediumseagreen, orange, dodgerblue);
+}
+
+.background-gradiant:nth-child(4) {
+    background-image: linear-gradient(90deg, tomato, orange, dodgerblue, mediumseagreen, slateblue, violet, white);
+}
